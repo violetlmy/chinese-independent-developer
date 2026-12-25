@@ -35,6 +35,9 @@
 #### Sirius(香港) - [Github](https://github.com/MrZone)
 * :white_check_mark: [TextRemover.video](https://textremover.video/)：浏览器里的 AI 视频去文字工具，可去除视频中的文字、字幕和硬字幕，支持框选区域、字幕或全部文字
 
+#### violetlmy - [GitHub](https://github.com/violetlmy)
+* :white_check_mark: [智途 Tour AI](https://travai.cn)：面向旅行社（地接、组团门店、专线批发）的 AI 旅游业务系统，支持文档拆行程报价、导游拍票报账与单团毛利核算
+
 #### hldqiuye123 - [Github](https://github.com/hldqiuye123)
 * :white_check_mark: [选导师对照表](https://hldqiuye123.github.io/mentor-shortlist/)：考研、保研和申博的导师比较工具，对照个人研究问题与各组近期论文，跟进联系进度，免费免登录，记录保存在本机，可导出 CSV 或打印
 
@@ -683,6 +686,8 @@
 * :white_check_mark: [出图台](https://mi9-tools.deed.page/#photo)：商品图批处理工具，一次最多处理 60 张静态图，可批量留边、加文字水印、按序号命名并打包下载（在线示例，电脑离线版 9.90 元买断）
 * :white_check_mark: [折一封生日信](https://mi9-tools.deed.page/#gift)：生日贺卡制作工具，把合照和祝福做成能拆信、点按吹蜡烛的 HTML 贺卡，也可导出 PNG 分享（在线示例，电脑离线版 9.90 元买断）
 
+#### 饭团 - [GitHub](https://github.com/fantuan-lab)
+* :white_check_mark: [LarkSIM](https://larksim.com/)：面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程
 
 #### lemoncn - [GitHub](https://github.com/lemoncn)
 * :white_check_mark: [脉高 mindGo](https://www.mindgoai.com/discover/)：区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）
@@ -1996,6 +2001,9 @@
 #### 小学后生(杭州) - [GitHub](https://github.com/Dnevend), [个人主页](https://dnevend.site/)
 * :white_check_mark: [ClassyGit](https://classygit.dev)：基于 GitHub 的个人主页与博客网站，将公开数据渲染成 System 6、8-bit、Windows 98、DOS 四套复古主题；输入任意公开用户名即可看效果，不用部署、不用注册、不用服务器 - [GitHub 仓库](https://github.com/Dnevend/classy-github)
 
+#### Nathan - [GitHub](https://github.com/siuserxiaowei)
+* :white_check_mark: [Angry Dance](https://angrydance.com/zh)：单张照片生成 AI 跳舞与整活竖屏视频的网站，无需剪辑经验或写英文提示词，上传人像、猫狗或爱车照片即可直出 9:16 无水印成片（内置愤怒之舞、狗狗跳舞、小狗大战美容师、微缩工人洗车等 23 款特效，复杂场景自动串联两步定帧与运镜）；支持中英文，采用一次性积分包计费免包月订阅，生成失败自动退还积分 - [英文版](https://angrydance.com) · [开源提示词配方库](https://github.com/siuserxiaowei/ai-photo-to-video-prompt-recipes)
+
 #### zerosoul - [GitHub](https://github.com/zerosoul)
 * :white_check_mark: [动动乐园](https://dongdongpark.com)：儿童体感运动游戏网站，用电脑自带摄像头就能玩，孩子跳、蹲、挥手，游戏跟着动；111 个游戏覆盖 3～18 岁，支持双人对战和班级轮流，适合室内体育课和雨天大课间；不用手柄不用安装，画面只在本机识别不上传，可以免费玩（另有可选会员） - [英文版](https://dongdongpark.com/en)
 
@@ -2080,6 +2088,9 @@
 * :white_check_mark: [iching.tools](https://iching.tools/zh-CN)：在线易经占卜，水墨风界面里点屏幕逐爻掷铜钱起卦，附 64 卦与 384 爻原文解读，可免费 AI 解卦，支持简繁英日韩等 10 种语言
 
 ### 2026 年 11 月 14 号添加
+
+#### Nathan - [GitHub](https://github.com/siuserxiaowei)
+* :white_check_mark: [giffgaff 保号提醒工具](https://getgiffgaff.com/tools/keep-number-reminder/)：境外卡保号日历提醒工具，输入上次使用日期在浏览器本地计算第 5 个月缓冲期并导出 .ics 日历文件，防范跨国号码因逾期未用被注销；纯本地计算不收集号码，免费免注册 - [开源仓库](https://github.com/siuserxiaowei/keep-number-reminder)
 
 #### Lorraine（新加坡） - [Github](https://github.com/LorraineLiuNUS)
 * :white_check_mark: [灵犀 Lyncis](https://lyncis.app/?g=ming&s=gh)：国学版 MBTI，输入生日，测出你在《周易》64 卦里的本命卦、身份名和本命神，还能拉朋友合一卦，看你们是什么组合；不算命、不断吉凶，每一句都有古籍出处，支持中英文，网页直接用
