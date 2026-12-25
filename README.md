@@ -32,8 +32,8 @@
 
 ### 2026 年 12 月 25 号添加
 
-#### Sirius(香港) - [Github](https://github.com/MrZone)
-* :white_check_mark: [TextRemover.video](https://textremover.video/)：浏览器里的 AI 视频去文字工具，可去除视频中的文字、字幕和硬字幕，支持框选区域、字幕或全部文字
+#### violetlmy - [GitHub](https://github.com/violetlmy)
+* :white_check_mark: [智途 Tour AI](https://travai.cn)：面向旅行社（地接、组团门店、专线批发）的 AI 旅游业务系统，支持文档拆行程报价、导游拍票报账与单团毛利核算
 
 #### mic-david - [Github](https://github.com/mic-david)
 * :white_check_mark: [ExportFerry Desk](https://exportferry.com/)：Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）
